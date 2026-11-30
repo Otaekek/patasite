@@ -67,7 +67,7 @@ export const gallerySections: GallerySection[] = [
     id: 'mapping',
     title: 'Mapping',
     description:
-      'Patatrack a développé son propre *logiciel de VJing audio-réactif*, capable aussi bien de diffuser des visuels de toutes sortes, de faire du mapping, ou même de contrôler des lumières. Nous avons créé tous les visuels *à la main, sans IA*, et le logiciel nous permet de les combiner et de les modifier selon les besoins de la scénographie. Nous pouvons également créer des visuels personnalisés pour chaque événement.',
+      'Patatrack a développé son propre *logiciel de VJing audio-réactif*, capable aussi bien de diffuser des visuels de toutes sortes, de faire du mapping, ou même de contrôler des lumières. Partant de visuels originaux, le logiciel nous permet de les combiner et de les modifier selon les besoins de la scénographie. Nous pouvons également créer des visuels personnalisés pour chaque événement.',
     icon: iconMapping,
     iconPosition: 'center 43%',
     images: mappingImages,
